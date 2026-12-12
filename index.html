@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feroall — Pre-Seasoned Cast Iron Cookware, Made in Kolhapur</title>
+<meta name="description" content="Pre-seasoned cast iron tawa, skillet, kadai and appe pan. Lifetime warranty, COD, free shipping on prepaid orders.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f5f0e8;--card:#fffdf9;--ink:#1c1917;--mut:#78716c;--line:#e7e0d5;
+  --ember:#c2410c;--ember2:#ea580c;--iron:#24201d;--r:24px;
+  --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.serif{font-family:Fraunces,serif}
+
+/* NAV */
+.bar{background:var(--iron);color:#e7e0d5;text-align:center;font-size:13px;padding:9px}
+.bar b{color:#fdba74}
+nav{position:sticky;top:0;z-index:20;background:rgba(245,240,232,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:26px;letter-spacing:-.5px}
+.logo i{font-style:normal;color:var(--ember)}
+nav ul{display:flex;gap:30px;list-style:none;font-size:14px;color:var(--mut)}
+nav ul a:hover{color:var(--ink)}
+.cart{display:flex;align-items:center;gap:8px;background:var(--ink);color:#fff;padding:10px 18px;border-radius:40px;font-size:14px;font-weight:600}
+.cart span{background:var(--ember2);border-radius:20px;padding:1px 8px;font-size:12px}
+
+/* BENTO */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:16px;padding:28px 0 16px}
+.b{border-radius:var(--r);background:var(--card);border:1px solid var(--line);padding:24px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.b:hover{transform:translateY(-3px);box-shadow:0 14px 40px -18px rgba(28,25,23,.25)}
+.b h3{font-size:17px;font-weight:600;margin-bottom:6px}
+.b p{color:var(--mut);font-size:14px;line-height:1.5}
+.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:var(--paper);margin-bottom:14px}
+
+/* hero tile — wood board + iron */
+.hero{grid-column:span 2;grid-row:span 3;padding:0;border:none;color:#fff;
+  background:
+   var(--noise),
+   repeating-linear-gradient(92deg,rgba(0,0,0,.0) 0 18px,rgba(0,0,0,.07) 19px 21px,rgba(0,0,0,0) 22px 40px),
+   repeating-linear-gradient(88deg,rgba(255,255,255,.04) 0 3px,transparent 3px 9px),
+   linear-gradient(160deg,#8a5a36,#5b3820 60%,#3d2414);}
+.hero:hover{transform:none}
+.hero-in{position:absolute;inset:0;padding:34px;display:flex;flex-direction:column;justify-content:space-between;z-index:2;pointer-events:none}
+.pill{display:inline-block;align-self:flex-start;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:30px;font-size:12px;letter-spacing:1px;backdrop-filter:blur(4px)}
+.hero h1{font-family:Fraunces,serif;font-size:clamp(34px,4vw,52px);line-height:1.05;letter-spacing:-1px;text-shadow:0 2px 20px rgba(0,0,0,.4);margin-top:14px;max-width:420px}
+.hero-bot{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;pointer-events:auto}
+.hero-price small{display:block;font-size:13px;opacity:.85}
+.hero-price b{font-size:30px}
+.hero-price s{opacity:.6;margin-left:8px}
+.btn{display:inline-block;background:var(--ember2);color:#fff;padding:15px 28px;border-radius:40px;font-weight:600;font-size:15px;border:none;cursor:pointer;font-family:inherit;box-shadow:0 8px 24px -6px rgba(234,88,12,.6);transition:.2s}
+.btn:hover{background:var(--ember);transform:translateY(-2px)}
+.hero-pan{position:absolute;z-index:1;width:72%;right:-4%;top:50%;transform:translateY(-50%) rotate(-8deg);border-radius:50%;mix-blend-mode:multiply;filter:drop-shadow(0 30px 30px rgba(0,0,0,.5)) contrast(1.05);animation:float 6s ease-in-out infinite;pointer-events:none}
+@keyframes float{50%{transform:translateY(-53%) rotate(-5deg)}}
+.hero-in::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(30,18,10,.75),rgba(30,18,10,.1) 60%);z-index:-1;border-radius:var(--r)}
+.hero-in{z-index:2}
+.p .img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.p:hover .img img{transform:scale(1.06)}
+.p .img{background:#fff}
+.p .cat{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--mut);margin:14px 4px 0}
+.p h3{margin-top:4px}
+.combo-tag{position:absolute;top:10px;right:10px;background:var(--ember2);color:#fff;font-size:11px;font-weight:600;padding:5px 10px;border-radius:20px}
+.logo img{height:38px;display:block}
+.faq{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--ember);font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--mut);font-size:14px;line-height:1.6;margin-top:10px}
+.care8{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.care8 div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.care8 b{font-family:Fraunces,serif;color:var(--ember);font-size:26px;display:block;margin-bottom:6px}
+.care8 h4{font-size:15px;margin-bottom:6px}
+.care8 p{color:var(--mut);font-size:13px;line-height:1.55}
+.founder-img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--paper)}
+.fq{display:flex;align-items:center;gap:14px}
+.revs{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.revs span{background:var(--paper);border-radius:20px;padding:5px 12px;font-size:12px}
+.stoves{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.stoves span{border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:5px 12px;font-size:12px}
+@media(max-width:980px){.faq{grid-template-columns:1fr}.care8{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.hero-pan{width:85%;right:-15%;top:45%}}
+.smoke{position:absolute;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.18);filter:blur(28px);left:55%;top:40%;z-index:1;animation:rise 6s infinite ease-out;pointer-events:none}
+.smoke:nth-of-type(2){animation-delay:2s;left:62%}
+.smoke:nth-of-type(3){animation-delay:4s;left:50%}
+@keyframes rise{0%{opacity:0;transform:translateY(40px) scale(.6)}30%{opacity:1}100%{opacity:0;transform:translateY(-200px) scale(1.6)}}
+
+/* iron texture tile */
+.iron{background:var(--noise),radial-gradient(circle at 30% 20%,#3a3430,#1a1715 70%);color:#f5f0e8;border:none}
+.iron p{color:#a8a29e}
+.iron .ico{background:rgba(255,255,255,.08)}
+.big{font-family:Fraunces,serif;font-size:44px;line-height:1;margin-bottom:6px}
+.ember-t{background:var(--noise),linear-gradient(150deg,#ea580c,#9a3412);color:#fff;border:none}
+.ember-t p{color:#fed7aa}
+.ember-t .ico{background:rgba(255,255,255,.15)}
+.w2{grid-column:span 2}
+.h2r{grid-row:span 2}
+.stars{color:#f59e0b;letter-spacing:2px;font-size:18px}
+.care-list{list-style:none;margin-top:12px;display:grid;gap:9px}
+.care-list li{font-size:14px;display:flex;gap:10px;align-items:center}
+.care-list b{width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:11px;flex:none}
+.arrow{position:absolute;right:20px;bottom:18px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:16px}
+
+/* SECTION */
+section{padding:70px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:28px;gap:20px;flex-wrap:wrap}
+.head h2{font-family:Fraunces,serif;font-size:clamp(30px,3.6vw,44px);letter-spacing:-1px}
+.head p{color:var(--mut)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{border:1px solid var(--line);background:var(--card);padding:9px 16px;border-radius:30px;font-family:inherit;font-size:13px;cursor:pointer;color:var(--mut)}
+.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* PRODUCTS */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;transition:.25s}
+.p:hover{box-shadow:0 14px 40px -18px rgba(28,25,23,.3);transform:translateY(-3px)}
+.p .img{position:relative;border-radius:16px;aspect-ratio:1/1;overflow:hidden;
+  background:var(--noise),repeating-linear-gradient(90deg,transparent 0 22px,rgba(0,0,0,.05) 23px 24px),linear-gradient(160deg,#c9a27e,#a37650)}
+.p canvas{width:100%;height:100%;display:block}
+.off{position:absolute;top:10px;left:10px;background:var(--ink);color:#fff;font-size:11px;font-weight:600;padding:5px 10px;border-radius:20px}
+.p h3{font-size:15px;font-weight:600;margin:14px 4px 6px;line-height:1.35}
+.p .pr{margin:0 4px 14px;display:flex;gap:8px;align-items:baseline}
+.p .pr b{font-size:19px}
+.p .pr s{color:var(--mut);font-size:13px}
+.p .add{margin-top:auto;border:1.5px solid var(--ink);background:none;padding:11px;border-radius:12px;font-weight:600;font-family:inherit;cursor:pointer;transition:.2s;font-size:14px}
+.p .add:hover{background:var(--ink);color:#fff}
+
+/* STORY bento */
+.story{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-auto-rows:220px;gap:16px}
+.quote{grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;padding:36px}
+.quote q{font-family:Fraunces,serif;font-size:clamp(22px,2.4vw,30px);line-height:1.35;quotes:none}
+.quote small{color:var(--ember);font-weight:600}
+
+/* FOOTER */
+footer{background:var(--iron);background-image:var(--noise);color:#a8a29e;padding:60px 0 30px;margin-top:40px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;line-height:2}
+footer h5{color:#f5f0e8;font-size:14px;margin-bottom:8px}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid #3a3430;margin-top:40px;padding-top:22px;text-align:center;font-size:13px}
+
+/* mobile sticky */
+.mbar{display:none}
+#toast{position:fixed;top:84px;left:50%;transform:translate(-50%,-150%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:40px;font-size:14px;font-weight:500;transition:.35s;z-index:50;white-space:nowrap}
+#toast.on{transform:translate(-50%,0)}
+.wa{position:fixed;right:20px;bottom:20px;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:30;box-shadow:0 8px 24px rgba(37,211,102,.45)}
+
+@media(max-width:980px){
+  .bento{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+  .hero{grid-row:span 3}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr 1fr}.quote{grid-column:span 2;grid-row:span 1}
+  .fgrid{grid-template-columns:1fr 1fr}
+  nav ul{display:none}
+}
+@media(max-width:600px){
+  .bento{gap:12px}
+  .hero{grid-column:span 2}
+  .w2{grid-column:span 2}
+  .hero-in{padding:22px}
+  .story{grid-template-columns:1fr}.quote{grid-column:span 1}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--card);border-top:1px solid var(--line);padding:10px 14px;gap:12px;align-items:center}
+  .mbar div{flex:1;font-size:12px;color:var(--mut)}.mbar b{display:block;color:var(--ink);font-size:16px}
+  .mbar .btn{padding:13px 22px}
+  .wa{bottom:84px}
+  body{padding-bottom:76px}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">🚚 <b>Free shipping</b> on prepaid orders across India · COD available</div>
+
+<nav><div class="wrap">
+  <a href="#" class="logo"><img src="https://www.feroallcookware.com/wp-content/uploads/2023/04/logo-3.png" alt="Feroall Cookware" onerror="this.outerHTML='feroall<i>.</i>'"></a>
+  <ul>
+    <li><a href="#shop">Shop</a></li>
+    <li><a href="#shop">Combos</a></li>
+    <li><a href="#faq">FAQs</a></li>
+    <li><a href="#care">Use &amp; Care</a></li>
+    <li><a href="#story">Our Story</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#shop" class="cart">Cart <span id="cc">0</span></a>
+</div></nav>
+
+<main class="wrap">
+
+<!-- BENTO HERO -->
+<div class="bento">
+  <div class="b hero">
+    <img class="hero-pan" src="https://www.feroallcookware.com/wp-content/uploads/2018/11/Skillet-1.webp" alt="Feroall Super Smooth Cast Iron Skillet">
+    <div class="smoke"></div><div class="smoke"></div><div class="smoke"></div>
+    <div class="hero-in">
+      <div>
+        <span class="pill">★ BEST SELLER</span>
+        <h1>The skillet your grandmother would approve of.</h1>
+      </div>
+      <div class="hero-bot">
+        <div class="hero-price"><small>Super Smooth Skillet + Handle Cover</small><b>₹1,050</b><s>₹1,289</s></div>
+        <button class="btn" onclick="addCart('Super Smooth Skillet',1050)">Buy Now</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="b iron">
+    <div class="ico">🛡️</div>
+    <div class="big">Lifetime</div>
+    <p>Warranty on every piece</p>
+  </div>
+
+  <div class="b">
+    <div class="ico">⭐</div>
+    <div class="stars">★★★★★</div>
+    <h3 style="margin-top:6px">Rated Excellent</h3>
+    <p>34 Google reviews from Jyoti, Pradnya, Swati, Mayura and other customers</p>
+  </div>
+
+  <div class="b ember-t">
+    <div class="ico">💵</div>
+    <h3>Cash on Delivery</h3>
+    <p>Pay when it reaches your kitchen</p>
+  </div>
+
+  <div class="b">
+    <div class="ico">🏭</div>
+    <h3>ISO 9001:2015</h3>
+    <p>Sand-cast at our own foundry in Kolhapur</p>
+  </div>
+
+  <div class="b iron w2">
+    <div class="ico">🔥</div>
+    <h3>Works on every heat source</h3>
+    <p>Pre-seasoned with two coats of sesame, linseed or groundnut oil.</p>
+    <div class="stoves"><span>Gas</span><span>Induction</span><span>Oven</span><span>Campfire</span></div>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section id="shop">
+  <div class="head">
+    <div><h2>Shop cast iron</h2><p>23 pieces, all pre-seasoned and ready to cook from the first day.</p></div>
+    <div class="filters" id="filters">
+      <button class="on" data-f="all">All</button>
+      <button data-f="tawa">Tawa</button>
+      <button data-f="skillet">Skillets &amp; Grill</button>
+      <button data-f="appe">Appe Patra</button>
+      <button data-f="kadai">Kadai</button>
+      <button data-f="pot">Pots</button>
+      <button data-f="combo">Combos</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<!-- STORY BENTO -->
+<section id="story" style="padding-top:20px">
+  <div class="story">
+    <div class="b quote">
+      <q>"We want every Indian kitchen to have cookware that is healthy, honest and built to outlast trends."</q>
+      <div class="fq"><img class="founder-img" src="https://www.feroallcookware.com/wp-content/uploads/2023/04/Profile_IMG.webp" alt="Priya Patil"><small>Priya Patil<br><span style="color:var(--mut);font-weight:400">Founder, Feroall</span></small></div>
+    </div>
+    <div class="b iron"><div class="ico">🔥</div><h3>Even heat</h3><p>The heavy iron holds heat steadily, which gives crisp dosas and a proper sear.</p></div>
+    <div class="b"><div class="ico">🌿</div><h3>No chemical coating</h3><p>There is no synthetic non-stick layer that could peel off into food.</p></div>
+    <div class="b"><div class="ico">🇮🇳</div><h3>Made in India</h3><p>Cast and finished at Gokul Shirgaon MIDC, Kolhapur.</p></div>
+    <div class="b"><div class="ico">🌍</div><h3>Ships worldwide</h3><p>Ships across India and abroad. Contact us for international rates.</p></div>
+  </div>
+</section>
+
+<section id="care" style="padding-top:20px">
+  <div class="head"><div><h2>Use &amp; Care</h2><p>Follow these steps to keep your pan smooth for decades.</p></div></div>
+  <div class="care8">
+    <div><b>01</b><h4>First use</h4><p>Wash, dry and preheat on low for 5 minutes. Use a little extra oil for the first 3–4 cooks.</p></div>
+    <div><b>02</b><h4>Medium-low flame</h4><p>Cast iron holds heat for a long time, so a high flame is not needed.</p></div>
+    <div><b>03</b><h4>Lift, don't slide</h4><p>Lift the pan on glass or ceramic cooktops so the surface does not get scratched.</p></div>
+    <div><b>04</b><h4>Hot handles</h4><p>Handles get hot, so always use the handle cover or a cloth.</p></div>
+    <div><b>05</b><h4>Never soak</h4><p>Do not leave the pan in water or in the sink, because it can rust.</p></div>
+    <div><b>06</b><h4>Gentle wash</h4><p>Let it cool, then wash with warm water and a mild detergent. Do not use bleach.</p></div>
+    <div><b>07</b><h4>Dry fully</h4><p>Wipe it with a towel or heat it briefly on a low flame.</p></div>
+    <div><b>08</b><h4>Oil lightly</h4><p>Coat the whole pan, handles included, with a thin layer of oil.</p></div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:20px">
+  <div class="head"><div><h2>FAQs</h2><p>Questions customers ask most often.</p></div></div>
+  <div class="faq">
+    <details><summary>What is seasoning?</summary><p>Seasoning is a layer of oil baked onto the iron. It prevents rust, gives a natural non-stick surface and gets darker and better the more you cook.</p></details>
+    <details><summary>How is Feroall cookware made?</summary><p>Each piece is sand-cast at our Kolhapur foundry, cleaned and inspected, then seasoned with two coats of sesame, linseed or groundnut oil.</p></details>
+    <details><summary>Are small holes or colour variations defects?</summary><p>No. They are natural in cast iron and do not affect cooking.</p></details>
+    <details><summary>Is the black residue harmful?</summary><p>No. It is leftover seasoning oil. Wipe it off, then wash the pan with soap and water.</p></details>
+    <details><summary>Food is sticking. What should I do?</summary><p>Add about a teaspoon of oil and heat the pan gradually. Once it cools, scrape off the food, then wash, dry and oil it before storing.</p></details>
+    <details><summary>I found rust. Is the pan ruined?</summary><p>No. Scrub it with warm soapy water, dry it, apply a thin coat of oil and bake it at 230–260°C for 45–60 minutes.</p></details>
+    <details><summary>When should I re-season?</summary><p>Re-season when food sticks, the heat spreads unevenly, rust appears or the oil layer flakes.</p></details>
+    <details><summary>Will it break if dropped?</summary><p>No. Our improved casting process means an accidental fall will not break it.</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact"><div class="wrap">
+  <div class="fgrid">
+    <div>
+      <div class="logo" style="color:#f5f0e8;margin-bottom:10px">feroall<i>.</i></div>
+      D-49, Gokul Shirgaon M.I.D.C,<br>Kolhapur 416234, Maharashtra<br>
+      <a href="tel:+917498654014">+91 74986 54014</a>
+    </div>
+    <div><h5>Shop</h5><a href="#shop">Flat Tawa</a><br><a href="#shop">Skillet</a><br><a href="#shop">Cooking Pot</a><br><a href="#shop">Kadai</a></div>
+    <div><h5>Help</h5>Warranty Registration<br>Returns &amp; Cancellation<br>Track Order<br>FAQs</div>
+    <div><h5>Follow</h5>Instagram<br>Facebook<br>LinkedIn</div>
+  </div>
+  <div class="copy">© 2026 Feroall Cookware · Pre-seasoned cast iron, made in India</div>
+</div></footer>
+
+<div class="mbar"><div>Skillet + Cover<b>₹1,050</b></div><button class="btn" onclick="addCart('Super Smooth Skillet',1050)">Buy Now</button></div>
+<a class="wa" href="https://wa.me/917498654014" target="_blank" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
+<div id="toast"></div>
+
+<script>
+const products=[{"n": "Castiron Roti Pan / Concave Pan", "p": 1300, "m": 1699, "f": "tawa", "img": "https://www.feroallcookware.com/wp-content/uploads/2024/11/Concave-pan-1-1024x1024.png", "url": "https://www.feroallcookware.com/product/castiron-roti-pan-concave-pan/"}, {"n": "Cast Iron Flat Tawa / Dosa Tawa", "p": 1250, "m": 1599, "f": "tawa", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/04/1-13.webp", "url": "https://www.feroallcookware.com/product/cast-iron-flat-tawa-dosa-tawa-flat-pan/"}, {"n": "Super Smooth Cast Iron Skillet", "p": 1050, "m": 1289, "f": "skillet", "img": "https://www.feroallcookware.com/wp-content/uploads/2018/11/Skillet-1.webp", "url": "https://www.feroallcookware.com/product/super-smooth-cast-iron-skillet/"}, {"n": "Castiron Big Skillet / Frypan", "p": 1300, "m": 1739, "f": "skillet", "img": "https://www.feroallcookware.com/wp-content/uploads/2024/11/BS-shop-page-1024x1024.png", "url": "https://www.feroallcookware.com/product/castiron-big-skillet-frypan/"}, {"n": "Castiron Round Grill Pan", "p": 1350, "m": 1979, "f": "skillet", "img": "https://www.feroallcookware.com/wp-content/uploads/2025/12/20251202_133139-1024x1024.jpg", "url": "https://www.feroallcookware.com/product/castiron-round-grill-pan/"}, {"n": "Cast Iron Square Grill Pan", "p": 1500, "m": 1789, "f": "skillet", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/04/1-14.webp", "url": "https://www.feroallcookware.com/product/cast-iron-square-grill-pan/"}, {"n": "Cast Iron Appe Patra / Paniyaram Pan", "p": 1050, "m": 1299, "f": "appe", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/04/WhatsApp-Image-2022-03-31-at-3.52.12-PM-1-1-1024x1024.webp", "url": "https://www.feroallcookware.com/product/cast-iron-appe-patra-paniyaram-pan/"}, {"n": "Appe Patra / Paniyaram Pan with Glass Lid", "p": 1320, "m": 1469, "f": "appe", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/04/WhatsApp-Image-2022-04-04-at-10.18.40-PM-1024x1024.webp", "url": "https://www.feroallcookware.com/product/cast-iron-appe-patra-paniyaram-pan-with-glass-lid/"}, {"n": "Castiron 12 Pit Appe Patra / Paddu Pan", "p": 1300, "m": 1699, "f": "appe", "img": "https://www.feroallcookware.com/wp-content/uploads/2026/11/file_0000000009e082088d114099c1715621-e1795947689716-1024x849.png", "url": "https://www.feroallcookware.com/product/castiron-12-pit-appe-patra-paddu-pan/"}, {"n": "Castiron 12 Pit Appe Patra with Glass Lid", "p": 1650, "m": 2199, "f": "appe", "img": "https://www.feroallcookware.com/wp-content/uploads/2026/11/shop-page-title-e1795947435236-960x1024.jpg", "url": "https://www.feroallcookware.com/product/castiron-12-pit-appe-patra-paddu-paniyaram-pan-with-glass-lid/"}, {"n": "Cast Iron Super Smooth Small Kadai", "p": 1050, "m": 1359, "f": "kadai", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/04/kadai-pic-1-1024x1024.webp", "url": "https://www.feroallcookware.com/product/cast-iron-super-smooth-small-kadai/"}, {"n": "Cast Iron Super Smooth Medium Kadai", "p": 1300, "m": 1699, "f": "kadai", "img": "https://www.feroallcookware.com/wp-content/uploads/2025/03/medium-kadai-1-1024x1024.png", "url": "https://www.feroallcookware.com/product/castiron-super-smooth-medium-kadai/"}, {"n": "Cast Iron Super Smooth Big Kadai", "p": 1500, "m": 2189, "f": "kadai", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/08/big-kadai-main-1024x1024.webp", "url": "https://www.feroallcookware.com/product/cast-iron-super-smooth-big-kadai/"}, {"n": "Cast Iron Mini Cooking Pot", "p": 1050, "m": 1329, "f": "pot", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/04/sm-l-1024x1024.webp", "url": "https://www.feroallcookware.com/product/cast-iron-mini-cooking-pot/"}, {"n": "Cast Iron Mini Cooking Pot with Glass Lid", "p": 1320, "m": 1379, "f": "pot", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/04/small-pot-lid-w-1024x1024.webp", "url": "https://www.feroallcookware.com/product/cast-iron-mini-cooking-pot-with-glass-lid/"}, {"n": "Cast Iron Big Cooking Pot", "p": 1250, "m": 1589, "f": "pot", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/04/cooking-pot.webp", "url": "https://www.feroallcookware.com/product/cast-iron-big-cooking-pot/"}, {"n": "Cast Iron Big Cooking Pot with Glass Lid", "p": 1550, "m": 1699, "f": "pot", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/04/big-pot-lid-4-1024x1024.webp", "url": "https://www.feroallcookware.com/product/cast-iron-big-cooking-pot-with-glass-lid/"}, {"n": "Cast Iron Tadka Pan / Melting Pot", "p": 800, "m": 1199, "f": "pot", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/04/14-1024x1024.webp", "url": "https://www.feroallcookware.com/product/cast-iron-tadka-pan-melting-pot/"}, {"n": "Cast Iron Curry Pan / Saucepan", "p": 1000, "m": 1269, "f": "pot", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/04/saucepan-1.webp", "url": "https://www.feroallcookware.com/product/cast-iron-curry-pan-saucepan/"}, {"n": "Desi Breakfast Combo: Flat Tawa + 7 Pit Appe Pan", "p": 2200, "m": 2890, "f": "combo", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/08/desi-combo-1024x1024.webp", "url": "https://www.feroallcookware.com/product/desi-breakfast-combo-seasoned-flat-tawa-pan-7-pit-appe-pan-paniyaram-kal/"}, {"n": "Everyday Essentials Combo (Small): Mini Pot + Flat Tawa", "p": 2200, "m": 3129, "f": "combo", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/08/everyday-essentials-small-combo-1024x1024.webp", "url": "https://www.feroallcookware.com/product/every-day-essentials-combo-small-mini-cooking-pot-flat-tawa/"}, {"n": "Everyday Essentials Combo (Big): Big Kadai + Flat Tawa", "p": 2660, "m": 3779, "f": "combo", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/08/everyday-essentials-combo-big-1024x1024.webp", "url": "https://www.feroallcookware.com/product/every-day-essentials-combo-big-big-kadai-flat-tawa/"}, {"n": "English Breakfast Combo: Skillet + Grill Pan", "p": 2450, "m": 2928, "f": "combo", "img": "https://www.feroallcookware.com/wp-content/uploads/2023/08/English-combo-1-1005x1024.webp", "url": "https://www.feroallcookware.com/product/english-breakfast-combo-seasoned-cast-iron-skillet-grill-pan/"}];
+const CAT={tawa:"Tawa",skillet:"Skillet & Grill",appe:"Appe Patra",kadai:"Kadai",pot:"Pots",combo:"Combo"};
+const grid=document.getElementById('grid');
+products.forEach(p=>{
+  const off=Math.round((1-p.p/p.m)*100);
+  const d=document.createElement('div');d.className='p';d.dataset.f=p.f;
+  d.innerHTML=`<div class="img"><img loading="lazy" src="${p.img}" alt="${p.n}"><span class="off">${off}% OFF</span>${p.f==='combo'?'<span class="combo-tag">COMBO</span>':''}</div>
+   <div class="cat">${CAT[p.f]}</div><h3>${p.n}</h3>
+   <div class="pr"><b>₹${p.p.toLocaleString('en-IN')}</b><s>₹${p.m.toLocaleString('en-IN')}</s></div>
+   <button class="add">Add to Cart</button>`;
+  d.querySelector('.add').onclick=()=>addCart(p.n,p.p);
+  grid.appendChild(d);
+});
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.p').forEach(c=>c.style.display=(b.dataset.f==='all'||c.dataset.f===b.dataset.f)?'':'none');});
+let cnt=0;
+function addCart(n,p){cnt++;document.getElementById('cc').textContent=cnt;
+  const t=document.getElementById('toast');t.textContent=`✓ ${n} added · ₹${p.toLocaleString('en-IN')}`;t.classList.add('on');clearTimeout(t._);t._=setTimeout(()=>t.classList.remove('on'),1800);}
+</script>
+</body>
+</html>
